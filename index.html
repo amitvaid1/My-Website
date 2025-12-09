@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Beginner Site</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a class="logo" href="index.html">AV Web Solutions</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+            <li><a href="templates.html">Templates</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div>
+          <p class="eyebrow">Welcome</p>
+          <h1>Build your first site with a clean, simple layout.</h1>
+          <p class="subtext">This starter page keeps things friendly and minimal so you can focus on your content.</p>
+          <div class="hero-actions">
+            <button id="cta-button" class="btn-primary">Get Started</button>
+            <button id="profile-button" class="btn-ghost">View Profile</button>
+          </div>
+        </div>
+        <div class="hero-card">
+          <p class="hero-card-title">Quick tips</p>
+          <ul>
+            <li>Swap in your brand name and a single clear tagline.</li>
+            <li>Keep buttons short—two to three words max.</li>
+            <li>Use one accent color to guide the eye to CTAs.</li>
+            <li>Limit hero text to one paragraph for quick scanning.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery">
+      <div class="container">
+        <div class="gallery-header">
+          <div>
+            <h2>Sample website looks</h2>
+            <p>See how your site could look in different layouts.</p>
+          </div>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-card">
+            <div class="gallery-card-content">
+              <p class="gallery-title">Hero + CTA</p>
+              <p class="gallery-desc">Single action, short value prop.</p>
+            </div>
+            <span class="gallery-label">Landing</span>
+          </div>
+          <div class="gallery-card">
+            <div class="gallery-card-content">
+              <p class="gallery-title">Work grid</p>
+              <p class="gallery-desc">Projects with quick summaries.</p>
+            </div>
+            <span class="gallery-label">Portfolio</span>
+          </div>
+          <div class="gallery-card">
+            <div class="gallery-card-content">
+              <p class="gallery-title">Post list</p>
+              <p class="gallery-desc">Readable feed with tags.</p>
+            </div>
+            <span class="gallery-label">Blog</span>
+          </div>
+          <div class="gallery-card">
+            <div class="gallery-card-content">
+              <p class="gallery-title">Agenda + CTA</p>
+              <p class="gallery-desc">Schedule, speakers, register.</p>
+            </div>
+            <span class="gallery-label">Event</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about-content">
+        <h2>About Me</h2>
+        <p>I’m building clean, fast sites for small businesses and personal brands. I focus on clear messaging, strong calls-to-action, and layouts that work well on both desktop and mobile.</p>
+        <p>My toolkit includes semantic HTML, modern CSS, and lightweight JavaScript for interactive touches. If you need a simple landing page, a portfolio, or an event page, I can adapt these templates to your content and style.</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="profile-modal" id="profile-modal" aria-hidden="true">
+    <div class="profile-dialog" role="dialog" aria-modal="true" aria-labelledby="profile-title">
+      <button class="modal-close" id="profile-close" aria-label="Close profile pop-up">×</button>
+      <div class="profile-media">
+        <img src="assets/images/profile.jpg" alt="Amit portrait" onerror="this.onerror=null;this.src='assets/images/profile-placeholder.svg';">
+      </div>
+      <div class="profile-body">
+        <p class="eyebrow">Founder</p>
+        <h3 id="profile-title">Amit</h3>
+        <p>I help brands launch clear, fast websites with focused calls-to-action. Let’s pick a template, tailor the copy, and ship quickly.</p>
+        <div class="profile-contact">
+          <span>+91 9588306883</span>
+          <a href="mailto:Vaid2730@gmail.com">Vaid2730@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-content">
+      <div>
+        <p class="footer-title">AV Web Solutions — IT services</p>
+        <p class="footer-text">We build fast, reliable web experiences: landing pages, portfolio sites, event pages, and blogs. Need help with copy, calls-to-action, or performance? Let’s ship a clean, responsive site together.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
+
